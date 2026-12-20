@@ -4,9 +4,8 @@ Planilha em Excel/Google Sheets para planejar 52 viagens a 11 destinos, comparan
 
 ## Preview
 
-![Custo x Orçamento por Destino](screenshots/grafico-custo-orcamento-destino.png)
-![Custo Planejado por Ano](screenshots/grafico-custo-por-ano.png)
-![Distribuição dos Custos por Categoria](screenshots/grafico-distribuicao-categorias.png)
+<img width="1278" height="447" alt="image" src="https://github.com/user-attachments/assets/f1ea014c-018c-4cc3-be3f-b2638747bc50" />
+
 
 ## Estrutura
 
