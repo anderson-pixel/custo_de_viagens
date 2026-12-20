@@ -5,6 +5,8 @@ Planilha em Excel/Google Sheets para planejar 52 viagens a 11 destinos, comparan
 ## Preview
 
 <img width="1278" height="447" alt="image" src="https://github.com/user-attachments/assets/f1ea014c-018c-4cc3-be3f-b2638747bc50" />
+<img width="633" height="301" alt="image" src="https://github.com/user-attachments/assets/23584cbb-be09-4a58-8405-d53cd9b180fe" />
+<img width="1103" height="482" alt="image" src="https://github.com/user-attachments/assets/8d3f8682-8ec7-4ab0-9f8d-0dcf204e6dc6" />
 
 
 ## Estrutura
