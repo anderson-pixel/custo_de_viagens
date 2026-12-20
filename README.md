@@ -25,14 +25,6 @@ Planilha em Excel/Google Sheets para planejar 52 viagens a 11 destinos, comparan
 - **Ano de maior gasto:** 2028 (R$ 194.740).
 - **Categorias:** transporte (31,7%) e hospedagem (27,5%) somam 59% do total.
 
-## Como funciona
-
-- Fórmulas como `SUMIF`, `INDEX/MATCH`, `IF` e `IFERROR` consolidam os dados automaticamente.
-- O ID de cada viagem é gerado por fórmula (país, ano, destino, transporte e número).
-- A coluna **Dentro do Orçamento?** marca cada viagem como `S` ou `Acima`.
-- A **Poupança / Ano** indica quanto guardar por ano até a data da viagem.
-- Uma célula de **conferência** compara a soma das categorias com o custo total e deve ficar em zero.
-
 ## Ferramentas
 
 Excel · Google Sheets
